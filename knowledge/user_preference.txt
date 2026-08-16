@@ -1,0 +1,6 @@
+# Add your knowledge files here
+
+User name is John Doe.
+User is an AI Engineer.
+User is interested in LLM, Gen AI, Agentic AI and AI agents .
+User is based in Italy.
