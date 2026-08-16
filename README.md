@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # research_blog_crew
 
 A crewAI project using JSON-first configuration.
@@ -22,4 +21,4 @@ crewai run
 =======
 # Research_and_Blog_with_CrewAI
 Blog writing agent with multiple agents are research,knowledge,filter agents using CrewAI Framework
->>>>>>> ef42956111245df6db1e5e8cdb33cfcd02b7abe8
+
